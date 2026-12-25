@@ -1,0 +1,15 @@
+# Build sonuçları
+bin/
+obj/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
