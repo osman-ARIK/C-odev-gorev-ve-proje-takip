@@ -40,3 +40,5 @@ GorevTakipUygulamasi/
 - `IAranabilir`: Metin bazlı arama için kullanılan arayüz.
 - `IsDurumu`: İş kalemlerinin durumlarını tutan enum yapısı.
 - `GecersizIslemException`: İş kuralları ihlal edildiğinde fırlatılan özel hata sınıfı.
+- `Calisan`: Çalışan bilgilerini ve kendisine atanan işleri tutan sınıf.
+- `IsKalemi`: Tüm iş kalemi türleri için ortak özellikleri barındıran soyut temel sınıf.
